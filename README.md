@@ -2,7 +2,7 @@
 
 I build software systems where **scale, clarity, and decision-making** intersect. 
 
-Most of my high-impact work happens in private environments. I view GitHub as my personal R&D lab—a space to iterate rapidly, testing architectural patterns and leveraging **AI as an execution accelerator** to move from concept to prototype at high velocity.
+Most of my high-impact work happens in private environments. I view GitHub as my personal R&D lab, a space to iterate rapidly, testing architectural patterns and leveraging **AI as an execution accelerator** to move from concept to prototype at high velocity.
 
 ---
 
